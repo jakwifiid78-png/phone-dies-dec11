@@ -2,6 +2,7 @@
 
 import os
 
+# Final entry text.
 LINE = (
     "At 1%, my phone spends its last breath warning me it's dying "
     "— thanks, that's exactly the energy I needed you to save."
